@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMG Studio | Wedding & Commercial Photography</title>
+<script>document.documentElement.className="js"</script>
+<meta name="description" content="Wedding, event, commercial photography and videography. View the portfolio, compare packages and send a booking enquiry on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" href="images/logo-gold.png">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+.herowrap{background:var(--wine);color:var(--blush)}
+:root{--ink:#2A211B;--wine:#2A211B;--blush:#EFE5D3;--paper:#FFFFFF;--brass:#C9A24B;--line:#DCCDB8;--serif:"Bodoni Moda",Georgia,serif;--sans:"Instrument Sans",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 var(--sans);color:var(--ink);background:var(--paper)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,5vw,3.4rem);margin-bottom:12px}
+section{padding:88px 0}
+.lead{max-width:56ch;color:#6b5d4f;margin-bottom:36px}
+.btn{display:inline-block;padding:14px 26px;border:2px solid currentColor;font:600 16px var(--sans);text-decoration:none;cursor:pointer;background:none;color:inherit}
+.btn.solid{background:var(--brass);border-color:var(--brass);color:#1d1319}
+.btn:hover{filter:brightness(1.08)}
+
+header{background:var(--wine);color:var(--blush)}
+nav{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;max-width:1180px;margin:0 auto;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font:500 1.35rem var(--serif);text-decoration:none}
+.brand img{height:64px;width:auto;display:block}
+.logo-gold{display:block;height:90px;width:auto;margin-bottom:12px}
+footer img{height:56px;width:auto;display:block}
+nav ul{display:flex;gap:26px;list-style:none;padding:0}
+nav ul a{text-decoration:none;font-weight:500}
+nav ul a:hover{text-decoration:underline;text-underline-offset:6px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;max-width:1180px;margin:0 auto;padding:48px 24px 88px}
+.hero h1{font-size:clamp(2.8rem,7.4vw,6rem);font-weight:700;margin-bottom:24px;animation:rise .8s ease both}
+.hero p{max-width:44ch;font-size:1.15rem;margin-bottom:32px;opacity:.9}
+.hero .btn+.btn{margin-left:10px}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+.ph{background:linear-gradient(135deg,#d8c6c1,#b99aa0);position:relative;overflow:hidden}
+.ph img{display:block;width:100%;height:100%;object-fit:cover}
+.hero .ph{aspect-ratio:4/5;border:1px solid rgba(241,231,228,.35);outline:1px solid var(--brass);outline-offset:12px}
+
+.tabs{display:flex;gap:8px;margin-bottom:28px;flex-wrap:wrap}
+.tabs button{padding:10px 20px;border:1.5px solid var(--ink);background:none;font:500 15px var(--sans);cursor:pointer;color:var(--ink)}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.grid{columns:3 260px;column-gap:16px}
+.grid figure{break-inside:avoid;margin-bottom:16px}
+.grid figure[hidden]{display:none}
+
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pack{background:var(--blush);padding:32px 28px;display:flex;flex-direction:column;border-top:6px solid var(--wine)}
+.pack.pick{background:var(--wine);color:var(--blush);border-top-color:var(--brass)}
+.pack h3{font-size:1.7rem;margin-bottom:6px}
+.price{font:700 2.1rem var(--serif);margin:8px 0 16px}
+.pack ul{padding-left:20px;margin-bottom:24px;flex:1}
+.pack li{margin-bottom:6px}
+.pack[hidden]{display:none}
+.pack .btn{text-align:center}
+
+.about{background:var(--blush)}
+.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
+.about .ph{aspect-ratio:1/1}
+
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:780px}
+label{display:flex;flex-direction:column;gap:6px;font-weight:500;font-size:15px}
+label.full,.full{grid-column:1/-1}
+input,select,textarea{font:17px var(--sans);padding:12px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);border-radius:0}
+textarea{min-height:120px;resize:vertical}
+#status{min-height:1.5em;font-weight:500}
+
+footer{background:var(--ink);color:var(--blush);padding:40px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:820px){
+.hero,.about .wrap{grid-template-columns:1fr}
+.packs{grid-template-columns:1fr}
+form{grid-template-columns:1fr}
+section{padding:60px 0}
+.hero .btn+.btn{margin:10px 0 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero h1{animation:none}}
+.pagehead{max-width:1180px;margin:0 auto;padding:24px 24px 64px}
+.pagehead h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:700;margin-bottom:12px;animation:rise .8s ease both}
+.pagehead p{max-width:50ch;opacity:.9;font-size:1.1rem}
+nav a[aria-current]{text-decoration:underline;text-underline-offset:6px}
+.cta{text-align:center;margin-top:48px}
+.hero p{animation:rise .8s .15s ease both}
+.hero .btn{animation:rise .8s .3s ease both}
+.hero .ph{animation:rise .9s .2s ease both}
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.hero h1,.hero p,.hero .btn,.hero .ph{animation:none}.js .reveal{opacity:1;transform:none;transition:none}}
+.play{position:absolute;inset:0;width:100%;height:100%;border:0;background:rgba(42,33,27,.25);cursor:pointer}
+.play::before{content:"";position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:var(--brass)}
+.play::after{content:"";position:absolute;left:50%;top:50%;margin:-11px 0 0 -6px;border-left:20px solid var(--ink);border-top:11px solid transparent;border-bottom:11px solid transparent}
+.play:hover::before{filter:brightness(1.1)}
+</style>
+</head>
+<body>
+
+<header>
+  <nav aria-label="Main">
+    <a class="brand" href="#home" aria-label="SMG Studio home"><img src="images/logo-beige.png" alt="SMG Studio"></a>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#book">Book</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<div data-view="home">
+<div class="herowrap">
+  <div class="hero" id="top">
+    <div>
+      <h1>Weddings and brands, photographed with care.</h1>
+      <p>Photography and videography for weddings, events and commercial work. Look through the portfolio, pick a package, then message me on WhatsApp to check your date.</p>
+      <a class="btn solid" href="#book">Check availability</a>
+      <a class="btn" href="#portfolio">See the portfolio</a>
+    </div>
+    <div class="ph"><img src="images/hero.jpg" alt="Featured photograph" onerror="this.remove()"></div>
+  </div>
+</div>
+
+<section id="packages">
+  <div class="wrap">
+    <h2>Packages</h2>
+    <p class="lead">Choose the type of shoot, then pick the package that fits. Not sure which one? Ask on WhatsApp and I will help.</p>
+    <div class="tabs" role="group" aria-label="Package type" id="pkTabs">
+      <button aria-pressed="true" data-f="wedding">Weddings &amp; events</button>
+      <button aria-pressed="false" data-f="commercial">Commercial</button>
+      <button aria-pressed="false" data-f="videography">Videography</button>
+    </div>
+    <div class="packs">
+      <article class="pack" data-c="wedding"><h3>Essential</h3><div class="price">RM 299</div><ul><li>1 professional photographer</li><li>Unlimited photos</li><li>Free travel fee (KK area)</li><li>Google Drive for online gallery</li></ul><a class="btn" href="#book" data-pick="Wedding: Essential">Book Essential</a></article>
+      <article class="pack pick" data-c="wedding"><h3>Signature</h3><div class="price">RM 699</div><ul><li>4 hours of coverage</li><li>1 professional photographer</li><li>Free outdoor session</li><li>Unlimited and edited photos</li><li>Google Drive for online gallery</li></ul><a class="btn solid" href="#book" data-pick="Wedding: Signature">Book Signature</a></article>
+      <article class="pack" data-c="wedding"><h3>Full Day</h3><div class="price">RM 1,099</div><ul><li>7 hours of coverage</li><li>1 professional photographer</li><li>Free outdoor session</li><li>Unlimited and edited photos</li><li>Google Drive for online gallery and 16GB pendrive</li></ul><a class="btn" href="#book" data-pick="Wedding: Full Day">Book Full Day</a></article>
+
+      <article class="pack" data-c="commercial" hidden><h3>Product Shoot</h3><div class="price">RM X,XXX</div><ul><li>Up to 10 products</li><li>White or styled background</li><li>Retouched files for web</li><li>2-day turnaround</li></ul><a class="btn" href="#book" data-pick="Commercial: Product Shoot">Book Product Shoot</a></article>
+      <article class="pack pick" data-c="commercial" hidden><h3>Brand Day</h3><div class="price">RM X,XXX</div><ul><li>Half-day on location or studio</li><li>Products, team and lifestyle</li><li>30 retouched images</li><li>Licence for web and social</li></ul><a class="btn solid" href="#book" data-pick="Commercial: Brand Day">Book Brand Day</a></article>
+      <article class="pack" data-c="commercial" hidden><h3>Campaign</h3><div class="price">RM X,XXX</div><ul><li>Full day with planning call</li><li>Shot list and art direction</li><li>60 retouched images</li><li>Extended licence</li></ul><a class="btn" href="#book" data-pick="Commercial: Campaign">Book Campaign</a></article>
+
+      <article class="pack" data-c="videography" hidden><h3>Highlight Reel</h3><div class="price">RM X,XXX</div><ul><li>Coverage hours</li><li>Number of videographers</li><li>Final edited video length</li><li>Delivery method</li></ul><a class="btn" href="#book" data-pick="Videography: Highlight Reel">Book Highlight Reel</a></article>
+      <article class="pack pick" data-c="videography" hidden><h3>Full Coverage</h3><div class="price">RM X,XXX</div><ul><li>Coverage hours</li><li>Number of videographers</li><li>Final edited video length</li><li>Delivery method</li></ul><a class="btn solid" href="#book" data-pick="Videography: Full Coverage">Book Full Coverage</a></article>
+      <article class="pack" data-c="videography" hidden><h3>Cinematic Film</h3><div class="price">RM X,XXX</div><ul><li>Coverage hours</li><li>Number of videographers</li><li>Final edited video length</li><li>Delivery method</li></ul><a class="btn" href="#book" data-pick="Videography: Cinematic Film">Book Cinematic Film</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="ph"><img src="images/about.jpg" alt="Portrait of the photographer" loading="lazy" onerror="this.remove()"></div>
+    <div>
+      <h2>About</h2>
+      <p class="lead">Write two or three sentences here: who you are, how long you have been shooting, and what a client can expect on the day. Keep it personal and specific.</p>
+    </div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="wrap">
+    <img class="logo-gold" src="images/logo-gold.png" alt="">
+    <h2>Book or ask a question</h2>
+    <p class="lead">Fill in the details and the form opens WhatsApp with your message ready to send. I reply as soon as I can.</p>
+    <form id="bookForm">
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Shoot type
+        <select name="type" required>
+          <option value="">Choose one</option>
+          <option>Wedding</option>
+          <option>Other event</option>
+          <option>Product photography</option>
+          <option>Brand or campaign</option>
+          <option>Videography</option>
+        </select>
+      </label>
+      <label>Date<input type="date" name="date" required></label>
+      <label>Location<input name="place" required placeholder="Venue or city"></label>
+      <label class="full">Package
+        <select name="pack" id="packSel">
+          <option>Not sure yet</option>
+          <option>Wedding: Essential</option><option>Wedding: Signature</option><option>Wedding: Full Day</option>
+          <option>Commercial: Product Shoot</option><option>Commercial: Brand Day</option><option>Commercial: Campaign</option>
+          <option>Videography: Highlight Reel</option><option>Videography: Full Coverage</option><option>Videography: Cinematic Film</option>
+        </select>
+      </label>
+      <label class="full">Details<textarea name="msg" placeholder="Tell me about your day or project"></textarea></label>
+      <div class="full"><button class="btn solid" type="submit">Send on WhatsApp</button></div>
+      <p class="full" id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</div>
+
+<section data-view="portfolio">
+  <div class="wrap">
+    <h2>Portfolio</h2>
+    <p class="lead">A selection of recent weddings, events and commercial shoots.</p>
+    <div class="tabs" role="group" aria-label="Filter portfolio" id="pfTabs">
+      <button aria-pressed="true" data-f="all">All</button>
+      <button aria-pressed="false" data-f="wedding">Weddings &amp; events</button>
+      <button aria-pressed="false" data-f="commercial">Commercial</button>
+      <button aria-pressed="false" data-f="video">Videography</button>
+    </div>
+    <div class="grid" id="pfGrid">
+      <figure class="ph" data-c="wedding" style="aspect-ratio:2/3"><img src="images/wedding-1.jpg" alt="Wedding photograph 1" loading="lazy" onerror="this.remove()"></figure>
+      <figure class="ph" data-c="commercial" style="aspect-ratio:1/1"><img src="images/commercial-1.jpg" alt="Commercial photograph 1" loading="lazy" onerror="this.remove()"></figure>
+      <figure class="ph" data-c="wedding" style="aspect-ratio:3/2"><img src="images/wedding-2.jpg" alt="Wedding photograph 2" loading="lazy" onerror="this.remove()"></figure>
+      <figure class="ph" data-c="commercial" style="aspect-ratio:4/5"><img src="images/commercial-2.jpg" alt="Commercial photograph 2" loading="lazy" onerror="this.remove()"></figure>
+      <figure class="ph" data-c="wedding" style="aspect-ratio:4/5"><img src="images/wedding-3.jpg" alt="Wedding photograph 3" loading="lazy" onerror="this.remove()"></figure>
+      <figure class="ph" data-c="commercial" style="aspect-ratio:3/2"><img src="images/commercial-3.jpg" alt="Commercial photograph 3" loading="lazy" onerror="this.remove()"></figure>
+      <figure class="ph" data-c="wedding" style="aspect-ratio:1/1"><img src="images/wedding-4.jpg" alt="Wedding photograph 4" loading="lazy" onerror="this.remove()"></figure>
+      <figure class="ph" data-c="commercial" style="aspect-ratio:2/3"><img src="images/commercial-4.jpg" alt="Commercial photograph 4" loading="lazy" onerror="this.remove()"></figure>
+      <figure class="ph" data-c="video" style="aspect-ratio:16/9"><img src="images/video-1.jpg" alt="Video 1 cover" loading="lazy" onerror="this.remove()"><button class="play" type="button" aria-label="Play video 1" data-yt="YOUR_VIDEO_ID_1"></button></figure>
+      <figure class="ph" data-c="video" style="aspect-ratio:16/9"><img src="images/video-2.jpg" alt="Video 2 cover" loading="lazy" onerror="this.remove()"><button class="play" type="button" aria-label="Play video 2" data-yt="YOUR_VIDEO_ID_2"></button></figure>
+      <figure class="ph" data-c="video" style="aspect-ratio:16/9"><img src="images/video-3.jpg" alt="Video 3 cover" loading="lazy" onerror="this.remove()"><button class="play" type="button" aria-label="Play video 3" data-yt="YOUR_VIDEO_ID_3"></button></figure>
+      <figure class="ph" data-c="video" style="aspect-ratio:16/9"><img src="images/video-4.jpg" alt="Video 4 cover" loading="lazy" onerror="this.remove()"><button class="play" type="button" aria-label="Play video 4" data-yt="YOUR_VIDEO_ID_4"></button></figure>
+    </div>
+    <div class="cta"><a class="btn solid" href="#book">Check availability</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span style="display:flex;align-items:center;gap:14px"><img src="images/logo-white.png" alt="SMG Studio"><span>&copy; <span id="yr"></span> SMG Studio</span></span>
+    <span><a href="#portfolio">Portfolio</a> &nbsp;|&nbsp; <a href="https://wa.me/60123456789" id="waLink">WhatsApp</a> &nbsp;|&nbsp; <a href="https://instagram.com/yourhandle">Instagram</a></span>
+  </div>
+</footer>
+
+<script>
+// Change this to your WhatsApp number: country code + number, digits only (no + or spaces).
+const WHATSAPP = "60123456789";
+const STUDIO = "SMG Studio";
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+document.getElementById("waLink").href = "https://wa.me/" + WHATSAPP;
+
+function tabs(id, onPick){
+  const box = document.getElementById(id);
+  box.addEventListener("click", e => {
+    const b = e.target.closest("button"); if(!b) return;
+    box.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    onPick(b.dataset.f);
+  });
+}
+tabs("pkTabs", f => document.querySelectorAll(".pack").forEach(el => el.hidden = el.dataset.c !== f));
+tabs("pfTabs", f => document.querySelectorAll("#pfGrid figure").forEach(el => el.hidden = f !== "all" && el.dataset.c !== f));
+
+// Home holds the front page, Packages, About and Book. Portfolio opens as its own view.
+const views = [...document.querySelectorAll("[data-view]")];
+function route(){
+  const h = location.hash.slice(1);
+  const name = h === "portfolio" ? "portfolio" : "home";
+  views.forEach(x => x.hidden = x.dataset.view !== name);
+  document.querySelectorAll("nav ul a").forEach(a => a.getAttribute("href") === "#" + (h || "home") ? a.setAttribute("aria-current","page") : a.removeAttribute("aria-current"));
+  const target = name === "home" && h && h !== "home" ? document.getElementById(h) : null;
+  target ? target.scrollIntoView() : window.scrollTo(0,0);
+}
+addEventListener("hashchange", route);
+route();
+
+document.querySelectorAll("[data-pick]").forEach(a => a.addEventListener("click", () => {
+  document.getElementById("packSel").value = a.dataset.pick;
+}));
+
+document.getElementById("bookForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const d = Object.fromEntries(new FormData(e.target));
+  const text = `Hi ${STUDIO}, I would like to make an enquiry.\n\nName: ${d.name}\nShoot type: ${d.type}\nDate: ${d.date}\nLocation: ${d.place}\nPackage: ${d.pack}\nDetails: ${d.msg || "-"}`;
+  const url = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(text);
+  document.getElementById("status").innerHTML = 'WhatsApp is opening. If nothing happens, <a href="' + url + '">tap here to send your message</a>.';
+  window.open(url, "_blank", "noopener");
+});
+
+// Fade-in on scroll for every section (also runs again when a page is opened from the menu)
+const io = new IntersectionObserver(entries => {
+  let n = 0;
+  entries.forEach(e => {
+    if(!e.isIntersecting) return;
+    e.target.style.transitionDelay = Math.min(n++, 6) * 90 + "ms";
+    e.target.classList.add("in");
+    io.unobserve(e.target);
+  });
+}, {threshold: .12, rootMargin: "0px 0px -40px 0px"});
+document.querySelectorAll("main h2, main .lead, main .tabs, .pack, #pfGrid figure, .about .ph, form, .cta, .logo-gold").forEach(el => {
+  el.classList.add("reveal");
+  io.observe(el);
+});
+
+// Videos: paste a YouTube video ID into data-yt. Clicking the cover loads the player.
+document.getElementById("pfGrid").addEventListener("click", e => {
+  const b = e.target.closest(".play"); if(!b) return;
+  const id = b.dataset.yt; if(!id || id.startsWith("YOUR_")) return;
+  b.closest("figure").innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>';
+});
+</script>
+</body>
+</html>
